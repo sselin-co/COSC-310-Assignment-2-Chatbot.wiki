@@ -80,7 +80,7 @@ you have done. Specifically:
 ## Evaluation Criteria 
 Specific evaluation criteria are:
 * **5 points:** Creation of individual GitHub accounts and having a team repository there.
-* **4 points: ** Brief description of project being done. Description and rationale for the chosen SDLC. List of limitations of the program submitted.
+* **4 points:** Brief description of project being done. Description and rationale for the chosen SDLC. List of limitations of the program submitted.
 * **6 points:** Listing of phases, tasks, subtasks. Breadth of coverage. Meaningful breakdown.
 * **10 points:** WBS including all task assignments, hour estimations, actual hours. Distribution of workload should be fair.
 * **5 points:** Gantt chart with start/end dates and dependencies.
