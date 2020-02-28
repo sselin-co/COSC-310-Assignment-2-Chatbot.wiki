@@ -74,7 +74,7 @@ agent may respond to them the same or differently in each case.
 ## Project Presentation
 During the class presentation for this assignment, give a short presentation on what
 you have done. Specifically:
-*Give a live demo of your project (about 3-4 minutes). Highlight anything that
+Give a live demo of your project (about 3-4 minutes). Highlight anything that
 * works particularly well and anything particularly poorly.
 * Give a brief overview of who did what (about 1 minute).
 * Show us the PM graphs of your project repository on GitHub (about 1 minute).
