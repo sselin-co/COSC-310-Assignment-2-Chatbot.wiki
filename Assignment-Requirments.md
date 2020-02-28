@@ -87,3 +87,6 @@ Specific evaluation criteria are:
 * **10 points:** Software's ability to undergo 30 turns of a dialogue. Quality of dialogue: is the conversation "smooth" and realistic? Coverage of test output provided.
 * **10 points:** Software design (at the class level) and understandability of code documentation.
 * **5 points:** Presentation: does the demo work? Were branches used per feature implemented? Did everyone contribute to the project in some way?
+
+## What to Submit
+The project report in PDF (submit on Canvas). Be sure to include your **full names** in your project submission.
